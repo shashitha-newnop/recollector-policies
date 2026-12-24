@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Terms for Recollector accounts and connected-device services">
+<title>Recollector Terms and Conditions</title>
+<style>
+:root{color-scheme:light;--ink:#1c1c1c;--muted:#555;--line:#dededb;--paper:#fafaf8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:920px;margin:auto;padding:40px 24px 72px}header{padding-bottom:24px;border-bottom:1px solid var(--line)}.brand{font-size:13px;letter-spacing:.15em;font-weight:700}h1{font-size:clamp(30px,5vw,44px);line-height:1.2;margin:12px 0}h2{font-size:23px;line-height:1.4;margin-top:40px}p,ul{margin:14px 0}li{margin:7px 0}a{color:#174f77;overflow-wrap:anywhere;text-underline-offset:3px}a:focus-visible{outline:3px solid #174f77;outline-offset:4px}nav{background:white;border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin:24px 0}nav ol{columns:2;padding-left:22px}section{scroll-margin-top:20px}.meta,footer{color:var(--muted);font-size:14px}footer{margin-top:42px;padding-top:20px;border-top:1px solid var(--line)}@media(max-width:600px){main{padding:24px 16px 48px}nav ol{columns:1}}@media print{body{background:white;font-size:11pt}main{padding:0;max-width:none}nav{display:none}h2{break-after:avoid}a{color:inherit}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand">RECOLLECTOR</div><h1>Recollector Terms and Conditions</h1><p class="meta">Effective date: 22 December 2026</p></header>
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#article-1">Article 1 — Parties and scope</a></li>
+<li><a href="#article-2">Article 2 — Eligibility and accounts</a></li>
+<li><a href="#article-3">Article 3 — Connected devices and functions</a></li>
+<li><a href="#article-4">Article 4 — Connectivity and permissions</a></li>
+<li><a href="#article-5">Article 5 — Safe operation and readings</a></li>
+<li><a href="#article-6">Article 6 — Acceptable use</a></li>
+<li><a href="#article-7">Article 7 — Content, support and privacy</a></li>
+<li><a href="#article-8">Article 8 — Intellectual property and app stores</a></li>
+<li><a href="#article-9">Article 9 — Third parties and charges</a></li>
+<li><a href="#article-10">Article 10 — Availability, updates and changes</a></li>
+<li><a href="#article-11">Article 11 — Suspension, deletion and responsibility</a></li>
+<li><a href="#article-12">Article 12 — Warranties, liability, law and contact</a></li></ol></nav>
+<section id="article-1"><h2>Article 1 — Parties and scope</h2>
+<p>These Terms govern Recollector and related account, connected-device, synchronization, notification and support services provided by IN&amp;OUT Co.,Ltd. (주식회사 인앤아웃, the “Company”, “we” or “us”). By accepting these Terms through the app and using the Service, you agree to these Terms. If you do not agree, do not register or use the Service. The Privacy Policy explains information processing; acceptance is not blanket consent to unrelated optional uses.</p>
+</section>
+<section id="article-2"><h2>Article 2 — Eligibility and accounts</h2>
+<p>You must be at least 13 and satisfy any higher local age or legal-capacity requirement, including any legally required parental authorization. Use only accounts and equipment you own or are authorized to manage. Provide accurate contact/account information and keep it current.</p>
+<p>Registration, login and recovery can require email/password, mobile verification or an available Google, Apple or Kakao account. Social sign-in may require additional phone verification. Protect your phone, credentials and codes; do not share them with someone claiming to be support. Notify us about suspected unauthorized access. We may limit repeated verification requests and replace a previous session when the account signs in on another installation. Provider/carrier restrictions can delay or prevent verification.</p>
+</section>
+<section id="article-3"><h2>Article 3 — Connected devices and functions</h2>
+<p>Recollector supports compatible refrigerators and party light/fan controllers. Depending on hardware, firmware, permissions and connectivity, the app discovers and registers Bluetooth devices, displays status, manages nicknames/room labels, and synchronizes device settings and state with the backend.</p>
+<p>Refrigerator functions can include zone power, measured/target temperature, Celsius/Fahrenheit, ECO/MAX mode, battery voltage/protection and error status. Light/fan functions can include power, brightness, color temperature, fan speed and timers. Only controls supported by the particular equipment can be applied. Some information or controls may be read-only or temporarily unavailable. A nearby scan result is not proof of compatibility or permission to connect.</p>
+</section>
+<section id="article-4"><h2>Article 4 — Connectivity and permissions</h2>
+<p>Bluetooth access and proximity are required for corresponding device functions. Older Android versions may require location authorization for Bluetooth scanning. Network access is needed for account, verification, registration, synchronization, support and related cloud functions. A photo picker supports an optional profile image; notifications are controlled by app and OS settings.</p>
+<p>Your phone can act as the bridge between Bluetooth equipment and our servers. Connection, notification and background operation depend on the OS, battery optimization, radio/network conditions and hardware. A successful command request or app illustration does not guarantee that a physical action has completed. Confirm important actions on the equipment. Foreground notifications use an in-app snackbar and permitted vibration; background notifications depend on system delivery and settings.</p>
+<p>On Android, when registered refrigerators or party light/fan controllers are loaded or paired while you are signed in, the app is visible and required Bluetooth and notification permissions are granted, the app starts a connected-device foreground service with a persistent Recollector notification. While the app process and service remain active, it can continue monitoring and reconnecting to devices and reporting their states, changes, connection events, identifiers and observation timestamps to our backend through a secure WebSocket gateway, including after switching apps, locking the screen or removing the app from Recents. This uses battery and network data and is subject to your carrier&#x27;s charges. The Privacy Policy explains processing and retention.</p>
+<p>The in-app push-notification switch does not stop this monitoring service or gateway reporting. To stop the service, sign out, remove all registered devices or use Android&#x27;s app-stop/force-stop controls. Refusing notification permission prevents background protection from starting but leaves corresponding Bluetooth functions available while the app is open. OS or manufacturer restrictions, a process kill, lost Bluetooth/network access, system app-stop controls, force-stop or a reboot can interrupt monitoring. Monitoring does not automatically restart after reboot; reopen the app to restore it when the required conditions are met. iOS does not run this Android foreground service and is subject to its own background-execution limits. Stopping monitoring does not switch off or reset physical equipment, cancel device settings or timers, or delete information already held by the service. Do not rely on background monitoring or its notification as proof of an uninterrupted connection or a completed physical action.</p>
+</section>
+<section id="article-5"><h2>Article 5 — Safe operation and readings</h2>
+<p>Follow the manufacturer&#x27;s installation, electrical, battery, ventilation, placement, operation and maintenance instructions. Do not bypass equipment safety limits or use the app to operate incompatible or unsafe equipment. Check the device directly when an action is important.</p>
+<p>Temperature readings can be delayed, rounded, affected by sensor position or operating conditions, or unavailable. For food safety and other temperature-sensitive storage, follow product guidance and use suitable independent checks. Timers and remote commands can fail when required connections or power are unavailable. Ensure your equipment is suitable for any unattended use.</p>
+<p>The Service does not guarantee continuous monitoring, emergency response or delivery of an alert and does not replace required safety equipment, direct inspection, professional advice or emergency services. If equipment appears unsafe, follow manufacturer instructions and appropriate emergency procedures. These limitations do not remove the Company&#x27;s obligations under applicable law.</p>
+</section>
+<section id="article-6"><h2>Article 6 — Acceptable use</h2>
+<p>Do not impersonate others, submit fraudulent information, access or control another person&#x27;s account/device without permission, interfere with the Service, introduce malicious software, evade access/verification controls, overload systems through abusive automation, infringe privacy or intellectual-property rights, or submit unlawful or abusive support content. Restrictions apply only to the extent permitted by law and do not remove rights to lawful interoperability, repair or security research.</p>
+</section>
+<section id="article-7"><h2>Article 7 — Content, support and privacy</h2>
+<p>You retain ownership of profile images, device labels and support content you provide. You must have permission to supply them. You grant the limited rights needed to store, display, transmit and process that content to provide, secure and support the requested Service and meet legal obligations; this is not a general license to sell your content.</p>
+<p>Diagnostics can contain identifiers, raw device messages, readings, commands and timestamps. Review the recipient before exporting/sharing. Do not send passwords, codes or unnecessary sensitive information. External email or Channel.io support is also subject to the relevant provider&#x27;s terms. Data collection, disclosure, retention, permissions and deletion are explained in the Recollector Privacy Policy.</p>
+</section>
+<section id="article-8"><h2>Article 8 — Intellectual property and app stores</h2>
+<p>The app, designs, logos and documentation belong to the Company or their licensors. You may use the Service for its intended lawful purpose subject to the applicable software license. Open-source components retain their own licenses and rights.</p>
+<p>For Apple-distributed software, Apple&#x27;s Standard End User License Agreement applies unless a separate applicable custom license is supplied: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a> . These Terms govern our services and do not designate themselves as a custom Apple EULA. Apple/Google store terms govern your relationship with the store. These Service Terms are between you and the Company; questions and claims about our services should be directed to us, without limiting applicable store or legal remedies.</p>
+</section>
+<section id="article-9"><h2>Article 9 — Third parties and charges</h2>
+<p>Sign-in, verification, messaging, app stores, external support, networks and connected equipment involve third parties with their own terms and notices. We remain responsible for our own obligations and any provider responsibilities imposed by law. Third-party availability and requirements can affect features.</p>
+<p>These Terms alone do not authorize a payment, subscription or automatic renewal. Any paid service must disclose its price, billing/cancellation terms and obtain the required agreement before charging. Hardware purchases, returns, repairs and warranties are governed by the relevant purchase/manufacturer terms and mandatory consumer law. Your carrier or provider may charge for SMS, data or connectivity.</p>
+</section>
+<section id="article-10"><h2>Article 10 — Availability, updates and changes</h2>
+<p>We may provide updates for compatibility, security and functionality, and some features may need a recent compatible app/OS/firmware. Store availability can vary; an unsuccessful version check does not establish that you have the latest version.</p>
+<p>We may interrupt or change the Service for maintenance, legal, safety, security or operational reasons, subject to applicable notices and remedies. For planned permanent service termination, we will generally provide at least 30 days&#x27; notice unless urgent circumstances or law require otherwise. Material changes to these Terms will be notified as required by law; changes unfavorable to existing users will generally be announced at least 30 days before taking effect. Required consent cannot be replaced simply by continued use.</p>
+</section>
+<section id="article-11"><h2>Article 11 — Suspension, deletion and responsibility</h2>
+<p>You can stop using the Service and request deletion of your Recollector account and associated personal data by emailing <a href="mailto:nilupalakshantha50@gmail.com">nilupalakshantha50@gmail.com</a> with the subject “Recollector account deletion”, identifying your account without providing passwords or codes. We may verify ownership. The Privacy Policy explains data rights, provider cleanup and lawful retention exceptions. Use an in-app deletion control if available in your version. Uninstalling or logging out is not account deletion.</p>
+<p>We may restrict access proportionately where necessary to address material breaches, unauthorized use, immediate security/safety risks or legal obligations. We will give notice and a reasonable opportunity to respond or remedy where appropriate and legally required; urgent action may precede notice. Contact support to seek review.</p>
+<p>Deleting an account does not ensure physical equipment is switched off, factory-reset or erased, does not delete a social-provider account and does not automatically cancel a hardware purchase. Follow the manufacturer&#x27;s reset/transfer instructions before giving equipment to someone else.</p>
+</section>
+<section id="article-12"><h2>Article 12 — Warranties, liability, law and contact</h2>
+<p>We provide the Service subject to the care, conformity and other duties imposed by applicable law and express commitments we make. We do not otherwise promise uninterrupted connections, perfectly accurate readings or guaranteed notifications. Responsibility for loss is determined under applicable law and the cause and circumstances. No provision excludes liability or remedies that cannot lawfully be excluded, including applicable rights relating to intentional wrongdoing, gross negligence, personal injury, privacy or consumer protection.</p>
+<p>These Terms are governed by the laws of the Republic of Korea, subject to mandatory consumer protections and jurisdiction rights applicable where you live. Competent courts are determined under applicable procedural law. You may contact us to seek an informal resolution without giving up legal deadlines, regulator complaints or statutory remedies. An unenforceable provision does not invalidate the remaining lawful provisions.</p>
+<p>Company: IN&amp;OUT Co.,Ltd. (주식회사 인앤아웃), Republic of Korea<br>
+Support: <a href="mailto:jdissanayake@newnop.net">jdissanayake@newnop.net</a> / +82 10-4685-7118<br>
+Privacy and account/data deletion: <a href="mailto:nilupalakshantha50@gmail.com">nilupalakshantha50@gmail.com</a></p>
+</section>
+<footer><p>© 2026 IN&amp;OUT Co.,Ltd. · Recollector<br>
+<a href="privacy-policy.html">Privacy Policy</a> · <a href="terms-and-conditions.html">Terms and Conditions</a> · <a href="privacy-policy.html#account-deletion">Account deletion</a></p></footer>
+</main>
+</body>
+</html>
