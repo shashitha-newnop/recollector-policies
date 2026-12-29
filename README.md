@@ -1,7 +1,30 @@
 # Recollector public support and policies
 
-Static English pages for the Recollector app. No accounts, backend form endpoint,
-third-party tracking, external fonts, or JavaScript are needed by this site.
+Static English, Korean (`ko`), Simplified Chinese (`zh`), and Japanese (`ja`)
+pages for the Recollector app, branded as IN&OUT Recollector. No accounts,
+backend form endpoint, third-party tracking, or external fonts are needed by
+this site. Language buttons work without JavaScript; a small optional script
+preserves the current section when switching languages.
+
+## Languages and editing
+
+English pages retain their existing URLs. Translated pages use the same filenames
+under `ko/`, `zh/`, and `ja/`. Every page links to the corresponding document in
+all four languages, and page navigation stays in the selected language.
+
+Edit English HTML at the root and translated titles/content in
+`translations/ko.py`, `translations/zh.py`, and `translations/ja.py`. Then run:
+
+```sh
+python scripts/build_locales.py
+python scripts/check_locales.py
+```
+
+Commit the generated HTML with the source changes. Hosting needs no build step
+or Python runtime. The builder shares navigation, language buttons, contents,
+branding, and footers across translations. Policy effective dates and contact
+addresses are preserved. Deletion email drafts have localized message bodies
+and the existing English subject used by the request process.
 
 ## Pages and store fields
 
