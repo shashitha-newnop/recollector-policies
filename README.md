@@ -1,7 +1,7 @@
 # Recollector public support and policies
 
 Static English, Korean (`ko`), Simplified Chinese (`zh`), and Japanese (`ja`)
-pages for the Recollector app, branded as IN&OUT Recollector. No accounts,
+pages for the Recollector app, branded as RECOLLECTOR. No accounts,
 backend form endpoint, third-party tracking, or external fonts are needed by
 this site. Language buttons work without JavaScript; a small optional script
 preserves the current section when switching languages.
@@ -66,10 +66,11 @@ it. There is no automated deletion form or false success/confirmation screen.
   privacy/deletion `nilupalakshantha50@gmail.com`.
 - Operate the advertised request process: ownership verification, account/profile
   image and associated-data cleanup, provider cleanup, and retention responses.
-- Confirm actual retention periods and publish any required specific periods once
-  established. No invented deletion deadline or backup retention duration is used.
-- The privacy/terms legal effective date remains 22 December 2026; new help pages
-  are dated 24 December 2026. Review legal revisions with the operator as needed.
+- Account and associated personal-data deletion is completed within 21 days of
+  receiving a request. Device data is stored temporarily for functionality and
+  synchronization and deleted when no longer needed. No numeric device-data or
+  backup retention duration has been supplied.
+- Policy effective dates and help-page update dates are 31 December 2026.
 - Recollector's in-app deletion navigation was commented out in the inspected
   mobile app. A public request page does not enable that control or replace an
   in-app account-deletion requirement. Verify the actual submitted app separately.

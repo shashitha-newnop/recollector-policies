@@ -52,7 +52,7 @@ def main():
             assert document.lang == language, path
             assert len(document.ids) == len(set(document.ids)), path
             assert not re.search(r'Co\.,Ltd|주식회사|IN&amp;OUT(?! Recollector)|\{\{|\ufffd', source), path
-            assert 'IN&amp;OUT Recollector' in source, path
+            assert 'RECOLLECTOR' in source, path
             assert [entry[0] for entry in document.languages] == ['en', 'ko', 'zh', 'ja'], path
             assert [entry[0] for entry in document.languages if entry[2] == 'page'] == [language], path
             documents[path.resolve()] = document

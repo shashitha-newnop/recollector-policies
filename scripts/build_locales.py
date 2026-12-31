@@ -25,11 +25,10 @@ def main():
     for page in PAGES:
         path = ROOT / (page + '.html')
         source = path.read_text(encoding='utf-8')
-        source = re.sub(r'IN&amp;OUT Co\.,Ltd\.(?: \((?:주식회사 인앤아웃|&#51452;&#49885;&#54924;&#49324;\s*&#51064;&#50532;&#50500;&#50883;)\))?', 'IN&amp;OUT Recollector', source)
-        source = source.replace('IN&amp;OUT Recollector (주식회사 인앤아웃,', 'IN&amp;OUT Recollector (')
-        source = source.replace('IN&amp;OUT Recollector ( the', 'IN&amp;OUT Recollector (the')
-        source = source.replace('2026 IN&amp;OUT Recollector &middot; Recollector', '2026 IN&amp;OUT Recollector')
-        source = source.replace('class="brand">RECOLLECTOR', 'class="brand">IN&amp;OUT Recollector')
+        source = re.sub(r'IN&amp;OUT Co\.,Ltd\.(?: \((?:주식회사 인앤아웃|&#51452;&#49885;&#54924;&#49324;\s*&#51064;&#50532;&#50500;&#50883;)\))?', 'RECOLLECTOR', source)
+        source = source.replace('RECOLLECTOR (주식회사 인앤아웃,', 'RECOLLECTOR (')
+        source = source.replace('RECOLLECTOR ( the', 'RECOLLECTOR (the')
+        source = source.replace('2026 RECOLLECTOR &middot; Recollector', '2026 RECOLLECTOR')
         source = re.sub(r'<nav class="language-switcher".*?</nav>\s*', '', source, flags=re.S)
         source = source.replace('<main>', '<main>\n' + switcher(page, 'en', 'Language'))
         if 'language-switcher.js' not in source:
@@ -63,8 +62,8 @@ def main():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{escape(item['title'], quote=True)} | IN&amp;OUT Recollector">
-<title>{escape(item['title'])} | IN&amp;OUT Recollector</title>
+<meta name="description" content="{escape(item['title'], quote=True)} | RECOLLECTOR">
+<title>{escape(item['title'])} | RECOLLECTOR</title>
 <link rel="stylesheet" href="../site.css">
 <script src="../language-switcher.js" defer></script>
 </head>
@@ -73,9 +72,9 @@ def main():
 <main>
 {switcher(page, language, data['language'])}
 <nav class="site-nav" aria-label="{data['navigation']}">{navigation}</nav>
-<header id="main-content" tabindex="-1"><div class="brand">IN&amp;OUT Recollector</div><h1>{escape(item['title'])}</h1><p class="meta">{date}</p></header>
+<header id="main-content" tabindex="-1"><div class="brand">RECOLLECTOR</div><h1>{escape(item['title'])}</h1><p class="meta">{date}</p></header>
 {body}
-<footer><p>&copy; 2026 IN&amp;OUT Recollector</p><nav aria-label="{data['navigation']}">{navigation}</nav></footer>
+<footer><p>&copy; 2026 RECOLLECTOR</p><nav aria-label="{data['navigation']}">{navigation}</nav></footer>
 </main>
 </body>
 </html>
